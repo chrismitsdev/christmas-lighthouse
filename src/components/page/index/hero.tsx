@@ -26,7 +26,7 @@ function Hero() {
         <div className='pt-24 px-6 pb-6 space-y-6 absolute bottom-0 inset-x-0 text-center bg-linear-to-b from-transparent to-app-background'>
           <Typography
             variant='h1'
-            className='text-brand-gold-3 not-sm:text-3xl'
+            className='mx-auto max-w-4xl text-brand-gold-3 not-sm:text-3xl'
             asChild
           >
             <h1>{t('title')}</h1>
