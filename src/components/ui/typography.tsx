@@ -4,7 +4,9 @@ import {cva, type VariantProps} from 'class-variance-authority'
 import {Slot} from 'radix-ui'
 import {cn} from '@/src/lib/utils'
 
-const typographyVariants = cva(['block', 'leading-6', 'text-balance'], {
+// No base line-height: each variant's font size brings its own. A base
+// `leading-*` would override it (tailwind-merge >= 3.7.1 keeps both classes).
+const typographyVariants = cva(['block', 'text-balance'], {
   variants: {
     variant: {
       h1: ['text-5xl font-serif font-bold'],
