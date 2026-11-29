@@ -40,6 +40,7 @@ function Activities({id, events}: {id: string; events: UpcomingEvent[]}) {
                   className='leading-6'
                 >
                   {format.dateTime(new Date(event.timestamp), {
+                    weekday: 'long',
                     day: 'numeric',
                     month: 'long',
                     year: 'numeric',
