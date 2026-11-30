@@ -70,6 +70,9 @@ function todayInGreece(now: Date): string {
 
 const PARADE_DATE = '2026-12-04'
 
+/** Parade start, Greek time (EET, UTC+2), for the event structured data. */
+export const PARADE_START = `${PARADE_DATE}T17:30:00+02:00`
+
 /** Whether the parade is today or still to come, in Greek time. */
 export function isParadeUpcoming(now = new Date()): boolean {
   return todayInGreece(now) <= PARADE_DATE
