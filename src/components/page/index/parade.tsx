@@ -7,7 +7,7 @@ import {
   MapPinIcon,
   TimerIcon
 } from 'lucide-react'
-import {useTranslations} from 'next-intl'
+import {useLocale, useTranslations} from 'next-intl'
 import banner from '@/public/sections/parade/images/parade-2026-banner.webp'
 import poster from '@/public/sections/parade/images/parade-2026-poster.webp'
 import {Container} from '@/src/components/shared/container'
@@ -129,6 +129,7 @@ function Parade({id, isUpcoming}: {id: string; isUpcoming: boolean}) {
 /** schema.org Event, so Google can show the parade as an event in search. */
 function ParadeEventData() {
   const t = useTranslations('pages.index.sections.parade')
+  const locale = useLocale()
   const event = {
     '@context': 'https://schema.org',
     '@type': 'Event',
@@ -138,6 +139,19 @@ function ParadeEventData() {
     eventStatus: 'https://schema.org/EventScheduled',
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
     isAccessibleForFree: true,
+    offers: {
+      '@type': 'Offer',
+      price: 0,
+      priceCurrency: 'EUR',
+      availability: 'https://schema.org/InStock',
+      url: `${siteUrl}/${locale}#parade`
+    },
+    performer: (['phaethon', 'philharmonic', 'modern-song'] as const).map(
+      (key) => ({
+        '@type': 'PerformingGroup',
+        name: t(`event.performers.${key}`)
+      })
+    ),
     image: [`${siteUrl}${banner.src}`],
     location: {
       '@type': 'Place',
