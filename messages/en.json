@@ -99,7 +99,12 @@
           "event": {
             "location": "Academy Park",
             "locality": "Alexandroupoli",
-            "municipality": "Municipality of Alexandroupoli"
+            "municipality": "Municipality of Alexandroupoli",
+            "performers": {
+              "phaethon": "Phaethon Conservatory Band",
+              "philharmonic": "Philharmonic of the Municipality of Alexandroupoli",
+              "modern-song": "Modern Song Department of the Municipal Conservatory of Alexandroupoli"
+            }
           },
           "video-description": "Highlights from the 2025 Christmas parade"
         },
