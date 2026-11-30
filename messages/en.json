@@ -68,25 +68,38 @@
           "nav-link": "Parade",
           "upcoming": {
             "section-header": {
-              "title": "Christmas parade",
-              "description": "The Christmas parade of the Municipality of Alexandroupoli, in collaboration with The Christmas Lighthouse, marks the opening of the park. Grab your Christmas hat and march with Santa, his elf and all our favourite characters!"
+              "title": "Christmas parade & tree lighting",
+              "description": "The Municipality of Alexandroupoli and The Christmas Lighthouse invite young and old on a magical route from Academy Park to the Christmas village, ending with the lighting of the Christmas tree!"
             },
             "info-card": {
               "title": "Friday, December 4, 2026 — 17:30",
-              "subtitle": "The Christmas Lighthouse opens its doors with a Christmas parade!",
-              "description": "Organised by the <axd>Municipality of Alexandroupoli</axd> in collaboration with The Christmas Lighthouse. Joining us: Santa with his elf, Olaf, the Minion, Mickey, Minnie, Pikachu, T-Rex, our living Christmas tree, the Panda, and the Grinch. 3,000 Christmas hats will be handed out at schools — bring yours and come march with us!"
+              "subtitle": "Put on warm clothes and your red Christmas hat, and let’s fill the streets of Alexandroupoli with music and joy!",
+              "details": {
+                "meeting-point": "<b>Starting point:</b> Academy Park (Πάρκο Ακαδημίας)",
+                "arrival": "<b>Arrival:</b> 17:00",
+                "start": "<b>Parade starts:</b> 17:30",
+                "finish": "<b>Finish:</b> the Christmas village at The Christmas Lighthouse",
+                "hats": "<b>Free</b> Christmas hats at the starting point"
+              },
+              "description": "Organised by the <axd>Municipality of Alexandroupoli</axd> in collaboration with The Christmas Lighthouse, the parade opens with the band of the Phaethon Conservatory, followed by the Philharmonic of the Municipality of Alexandroupoli and the Modern Song Department of the Municipal Conservatory of Alexandroupoli. Joining us: Santa, the elves, Minnie and Mickey Mouse, Pikachu, a Minion, T-Rex, our living Christmas tree, the Panda and Olaf! The route follows Dimokratias Avenue and Kyprou Street to Lighthouse Square and ends at the Christmas village, where the Mayor of Alexandroupoli will light the Christmas tree, officially opening the festive season. And the night goes on with a big party with music!"
             }
           },
           "past": {
             "section-header": {
-              "title": "Christmas parade",
-              "description": "The Christmas parade of the Municipality of Alexandroupoli, in collaboration with The Christmas Lighthouse, opened this year’s season with Santa, his elf and all our favourite characters."
+              "title": "Christmas parade & tree lighting",
+              "description": "The Christmas parade of the Municipality of Alexandroupoli and The Christmas Lighthouse, followed by the lighting of the Christmas tree, opened this year’s season."
             },
             "info-card": {
               "title": "Friday, December 4, 2026 — 17:30",
               "subtitle": "Thank you to everyone who marched with us!",
-              "description": "Organised by the <axd>Municipality of Alexandroupoli</axd> in collaboration with The Christmas Lighthouse, the Christmas parade marked the opening of the park. See you at next year’s parade!"
+              "description": "Organised by the <axd>Municipality of Alexandroupoli</axd> in collaboration with The Christmas Lighthouse, the parade went from Academy Park to the Christmas village, where the lighting of the Christmas tree marked the opening of the festive season. See you at next year’s parade!"
             }
+          },
+          "poster-alt": "Poster: Christmas parade and tree lighting, December 4, 2026, 17:30. Start: Academy Park. Finish: Christmas village.",
+          "event": {
+            "location": "Academy Park",
+            "locality": "Alexandroupoli",
+            "municipality": "Municipality of Alexandroupoli"
           },
           "video-description": "Highlights from the 2025 Christmas parade"
         },
@@ -102,7 +115,7 @@
           },
           "events": {
             "4/12": {
-              "afternoon": "The Christmas Lighthouse opens its doors! At 17:30, the Christmas parade of the Municipality of Alexandroupoli, in collaboration with The Christmas Lighthouse, takes to the streets! Joining us: Santa with his elf, Olaf, the Minion, Mickey, Minnie, Pikachu, T-Rex, our living Christmas tree, the Panda, and the Grinch. 3,000 Christmas hats will be handed out at schools — grab yours and come march with us!"
+              "afternoon": "The Christmas Lighthouse opens its doors! At 17:30 the Christmas parade of the Municipality of Alexandroupoli, in collaboration with The Christmas Lighthouse, sets off from Academy Park (arrival 17:00) and ends with the tree lighting at the Christmas village! Joining us: Santa with his elf, Olaf, the Minion, Mickey, Minnie, Pikachu, T-Rex, our living Christmas tree, the Panda, and the Grinch. Free Christmas hats at the starting point — grab yours and come march with us!"
             },
             "5/12": {
               "morning": "Quiz time with Santa!",
