@@ -3,7 +3,7 @@
     "metadata": {
       "index-page": "Home",
       "menu-page": "Menu",
-      "description": "The Christmas Lighthouse is the festive Christmas park of Alexandroupoli featuring the ice rink, charity parade, interactive games, workshops and holiday events for all ages."
+      "description": "The Christmas Lighthouse is the festive Christmas park of Alexandroupoli featuring the ice rink, Christmas parade, interactive games, workshops and holiday events for all ages."
     },
     "index": {
       "sections": {
@@ -24,7 +24,7 @@
             },
             "parade-card": {
               "title": "Christmas parade",
-              "description": "Celebrate the season with Santa, lively elves, sparkling costumes, and captivating performances, all dedicated to raising funds for children and families in need."
+              "description": "Celebrate the season with Santa, lively elves, sparkling costumes, and captivating performances, as the parade leads the way to the Christmas tree lighting."
             },
             "events-card": {
               "title": "Interactive events",
