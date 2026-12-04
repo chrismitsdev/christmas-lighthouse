@@ -15,8 +15,8 @@ importers:
         specifier: ^2.6.9
         version: 2.6.9
       '@chrismitsdev/menu-data':
-        specifier: github:chrismitsdev/menu-data#v1.0.1
-        version: https://codeload.github.com/chrismitsdev/menu-data/tar.gz/67e2a5159ac19b36ee749497f35ddbc44f621718
+        specifier: github:chrismitsdev/menu-data#v1.0.2
+        version: https://codeload.github.com/chrismitsdev/menu-data/tar.gz/76312a6e457ff8ecf5214833f2e3b45184f8c8b8
       '@react-email/ui':
         specifier: ^6.11.17
         version: 6.11.17(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -237,8 +237,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@chrismitsdev/menu-data@https://codeload.github.com/chrismitsdev/menu-data/tar.gz/67e2a5159ac19b36ee749497f35ddbc44f621718':
-    resolution: {gitHosted: true, integrity: sha512-cVlujcKiPgb2lyILj62Pb/J8u4ZaGxk3Ik3IP9SlDyYhub05ixmseP4FEUOn+tLgbbRBLLTnMu/0BggcInT1Tw==, tarball: https://codeload.github.com/chrismitsdev/menu-data/tar.gz/67e2a5159ac19b36ee749497f35ddbc44f621718}
+  '@chrismitsdev/menu-data@https://codeload.github.com/chrismitsdev/menu-data/tar.gz/76312a6e457ff8ecf5214833f2e3b45184f8c8b8':
+    resolution: {gitHosted: true, integrity: sha512-mOGJV1OIDfZMiH0EnyuQDKDohd7u7cMfKlhxonJJXCxgu46AgZlKY0MTmhl3xGUQqAm3qOrMUREeqhW8k2ezyA==, tarball: https://codeload.github.com/chrismitsdev/menu-data/tar.gz/76312a6e457ff8ecf5214833f2e3b45184f8c8b8}
     version: 1.0.0
 
   '@eloqnt/config@0.1.2':
@@ -2747,7 +2747,7 @@ snapshots:
   '@biomejs/cli-win32-x64@2.6.9':
     optional: true
 
-  '@chrismitsdev/menu-data@https://codeload.github.com/chrismitsdev/menu-data/tar.gz/67e2a5159ac19b36ee749497f35ddbc44f621718': {}
+  '@chrismitsdev/menu-data@https://codeload.github.com/chrismitsdev/menu-data/tar.gz/76312a6e457ff8ecf5214833f2e3b45184f8c8b8': {}
 
   '@eloqnt/config@0.1.2': {}
 
