@@ -43,7 +43,7 @@
     "rimraf": "6.1.4",
     "sharp": "^0.35.5",
     "sonner": "^2.0.8",
-    "tailwind-merge": "^3.7.1",
+    "tailwind-merge": "^3.7.3",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
     "valibot": "^1.5.0"
