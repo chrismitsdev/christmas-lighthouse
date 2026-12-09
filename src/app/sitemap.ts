@@ -16,12 +16,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     videos: [
       {
-        title: '2025 Christmas Charity Parade',
+        title: '2026 Christmas Parade',
         description:
-          'Highlights from the 2025 Christmas Charity Parade at the Port of Alexandroupoli.',
-        thumbnail_loc: `${siteUrl}/sections/parade/images/parade-poster.webp`,
-        content_loc: `${siteUrl}/sections/parade/video/parade-video.mp4`,
-        publication_date: '2025-11-30',
+          'Highlights from the 2026 Christmas parade and tree lighting in Alexandroupoli.',
+        thumbnail_loc: `${siteUrl}/sections/parade/images/parade-2026-video-poster.webp`,
+        content_loc: `${siteUrl}/sections/parade/video/parade-2026-video.mp4`,
+        publication_date: '2026-12-09',
         family_friendly: 'yes'
       }
     ]
