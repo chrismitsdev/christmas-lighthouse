@@ -95,10 +95,10 @@ function Parade({id, isUpcoming}: {id: string; isUpcoming: boolean}) {
           </div>
 
           <figure className='space-y-3'>
-            {/* biome-ignore lint: No talking on video */}
+            {/* biome-ignore lint: Speech in the video has burned-in subtitles */}
             <video
               className='mx-auto w-full rounded-lg'
-              poster='/sections/parade/images/parade-poster.webp'
+              poster='/sections/parade/images/parade-2026-video-poster.webp'
               preload='none'
               controls
               playsInline
@@ -107,7 +107,7 @@ function Parade({id, isUpcoming}: {id: string; isUpcoming: boolean}) {
               title={t('video-description')}
             >
               <source
-                src='/sections/parade/video/parade-video.mp4'
+                src='/sections/parade/video/parade-2026-video.mp4'
                 type='video/mp4'
               />
             </video>
