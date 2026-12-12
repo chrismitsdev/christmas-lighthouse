@@ -1,18 +1,15 @@
-#!/bin/bash
-
-echo "🚀 Checking before pushing..."
-
-echo ""
-echo "⏳ Generating project types..."
-pnpm next typegen
+# Runs this repo's `check` script (see package.json) before every push.
+# Any failing step aborts the push.
 
 echo ""
-echo "⏳ Type-checking..."
-pnpm typecheck || { echo ""; echo "❌ Type errors. Push aborted."; exit 1; }
-
+echo "✋ Checking before pushing..."
 echo ""
-echo "⏳ Linting..."
-pnpm lint || { echo ""; echo "❌ Lint errors. Push aborted."; exit 1; }
+
+pnpm check || {
+  echo ""
+  echo "❌ Checks failed. Push aborted."
+  exit 1
+}
 
 echo ""
 echo "✅ All checks passed. Pushing..."
