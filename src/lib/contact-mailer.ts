@@ -7,7 +7,7 @@ export const CONTACT_KEY_PREFIX = 'christmas-lighthouse:'
 
 export const contactMailer = createContactMailer({
   keyPrefix: CONTACT_KEY_PREFIX,
-  subject: 'Φόρμα επικοινωνίας - Christmas Lighthouse',
+  subject: 'Φόρμα επικοινωνίας - The Christmas Lighthouse',
   resend: new Resend(process.env.RESEND_API_KEY),
   store: createUpstashCounterStore({
     url: process.env.CONTACT_REDIS_KV_REST_API_URL,
