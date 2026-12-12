@@ -9,7 +9,7 @@ import {
   UserIcon
 } from 'lucide-react'
 import {useLocale, useTranslations} from 'next-intl'
-import {useActionState, useEffect} from 'react'
+import {useActionState, useEffect, useState} from 'react'
 import {Container} from '@/src/components/shared/container'
 import {Section} from '@/src/components/shared/section'
 import {Button} from '@/src/components/ui/button'
@@ -41,6 +41,12 @@ function Contact({id}: {id: string}) {
     sendContactForm.bind(null, useLocale()),
     initialState
   )
+  // When the form appeared; sends within seconds of it are bots
+  const [startedAt, setStartedAt] = useState('')
+
+  useEffect(() => {
+    setStartedAt(String(Date.now()))
+  }, [])
 
   useEffect(() => {
     if (state.ok === null) return
@@ -82,12 +88,17 @@ function Contact({id}: {id: string}) {
             <CardContent className='space-y-4 not-sm:pt-10'>
               {/* Honeypot: off-screen, so only bots fill it in */}
               <input
-                className='absolute -left-[9999px] size-px opacity-0'
+                className='absolute left-[-9999px] size-px opacity-0'
                 type='text'
                 name='website'
                 tabIndex={-1}
                 autoComplete='off'
                 aria-hidden
+              />
+              <input
+                type='hidden'
+                name='startedAt'
+                value={startedAt}
               />
               <Input
                 defaultValue={state.data.fullname}

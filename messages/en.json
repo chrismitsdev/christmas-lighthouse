@@ -252,6 +252,10 @@
                 "resend-error": {
                   "title": "Message not sent",
                   "description": "We couldn’t send your message due to a technical issue. Please try again later."
+                },
+                "rate-limited": {
+                  "title": "Too many messages",
+                  "description": "You've sent several messages in a short time. Please try again in a few minutes."
                 }
               }
             }

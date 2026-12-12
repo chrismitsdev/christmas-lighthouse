@@ -1,8 +1,10 @@
 'use server'
 
+import {clientIp, isBotSubmission, isSpamLike} from '@chrismitsdev/contact-mail'
+import {headers} from 'next/headers'
 import type {Locale} from 'next-intl'
-import {Resend} from 'resend'
 import {
+  check,
   email,
   flatten,
   type InferOutput,
@@ -18,8 +20,7 @@ import {
   trim
 } from 'valibot'
 import {InternalEmail} from '@/src/components/email/internal-email'
-
-const resend = new Resend(process.env.RESEND_API_KEY)
+import {contactMailer} from '@/src/lib/contact-mailer'
 
 const errorMessages = {
   el: {
@@ -29,7 +30,8 @@ const errorMessages = {
     fullnameMaxLength: 'Το πολύ 50 χαρακτήρες',
     email: 'Μη έγκυρη μορφή email',
     phoneRegex: 'Μη έγκυρος αριθμός τηλεφώνου',
-    messageMaxLength: 'Το πολύ 1000 χαρακτήρες'
+    messageMaxLength: 'Το πολύ 1000 χαρακτήρες',
+    messageSpam: 'Βρέθηκε ανεπιθύμητο μήνυμα. Δοκιμάστε να αναδιατυπώσετε.'
   },
   en: {
     string: 'Must be letters & numbers',
@@ -38,7 +40,8 @@ const errorMessages = {
     fullnameMaxLength: 'At most 50 characters',
     email: 'Invalid email format',
     phoneRegex: 'Invalid phone number',
-    messageMaxLength: 'At most 1000 characters'
+    messageMaxLength: 'At most 1000 characters',
+    messageSpam: 'Spam-like message detected. Try rephrasing.'
   }
 }
 
@@ -70,7 +73,11 @@ const ContactFormSchema = object({
   ),
   message: pipe(
     ...trimmedNonEmptyString,
-    maxLength(1000, ({lang}) => errorMessages[lang as Locale].messageMaxLength)
+    maxLength(1000, ({lang}) => errorMessages[lang as Locale].messageMaxLength),
+    check(
+      (input) => !isSpamLike(input),
+      ({lang}) => errorMessages[lang as Locale].messageSpam
+    )
   )
 })
 
@@ -79,7 +86,7 @@ type ContactFormFieldErrors = Partial<Record<keyof ContactFormData, string>>
 type ContactFormResponse =
   | {ok: null}
   | {ok: true}
-  | {ok: false; reason: 'valibot-error' | 'resend-error'}
+  | {ok: false; reason: 'valibot-error' | 'resend-error' | 'rate-limited'}
 
 export type ContactFormActionState = ContactFormResponse & {
   data: ContactFormData
@@ -91,8 +98,8 @@ export async function sendContactForm(
   _prevState: ContactFormActionState,
   formData: FormData
 ): Promise<ContactFormActionState> {
-  // Honeypot: hidden from people, so only bots fill it in. Pretend success.
-  if (formData.get('website')) {
+  // Honeypot or filled in too fast: only bots do that. Pretend success.
+  if (isBotSubmission(formData)) {
     return {...successState}
   }
 
@@ -126,51 +133,21 @@ export async function sendContactForm(
     }
   }
 
-  // Prepare error object
-  const resendErrorData: ContactFormActionState = {
-    data: result.output,
-    fieldErrors: {},
-    ok: false,
-    reason: 'resend-error'
-  }
+  // Resend, rate-limited per IP (3 per 10 minutes, 10 per day)
+  const sent = await contactMailer.send({
+    ip: clientIp(await headers()),
+    replyTo: result.output.email,
+    fields: result.output,
+    content: {react: InternalEmail(result.output)}
+  })
 
-  const from = process.env.CONTACT_EMAIL_FROM
-  const to = process.env.CONTACT_EMAIL_TO
-  const cc = process.env.CONTACT_EMAIL_CC
-
-  if (!from || !to) {
-    console.error(
-      '❌ Form submission failed: CONTACT_EMAIL_FROM or CONTACT_EMAIL_TO is not set'
-    )
-
-    return resendErrorData
-  }
-
-  // Attempt form submission
-  try {
-    const response = await resend.emails.send({
-      from,
-      to: splitAddresses(to),
-      cc: cc ? splitAddresses(cc) : undefined,
-      replyTo: result.output.email,
-      subject: `Φόρμα επικοινωνίας - Christmas Lighthouse${subjectTag()}`,
-      react: InternalEmail(result.output)
-    })
-
-    if (response.error) {
-      console.error('❌ Form submission failed:', response.error)
-
-      return resendErrorData
+  if (!sent.ok) {
+    return {
+      data: result.output,
+      fieldErrors: {},
+      ok: false,
+      reason: sent.reason === 'rate-limited' ? 'rate-limited' : 'resend-error'
     }
-
-    console.log('✅ Email sent successfully:', response.data.id)
-  } catch (error) {
-    console.error(
-      '❌ Form submission failed:',
-      error instanceof Error ? error.message : error
-    )
-
-    return resendErrorData
   }
 
   // Reset fields if submission was successful
@@ -186,28 +163,4 @@ const successState: ContactFormActionState = {
   },
   fieldErrors: {},
   ok: true
-}
-
-/**
- * Marks test emails in the subject. VERCEL_ENV (not NODE_ENV, which is
- * 'production' on preview deployments too) tells the live site apart; it is
- * unset when running locally without the Vercel env.
- */
-function subjectTag(): string {
-  switch (process.env.VERCEL_ENV) {
-    case 'production':
-      return ''
-    case 'preview':
-      return ' (Preview)'
-    default:
-      return ' (Dev mode)'
-  }
-}
-
-/** Comma-separated env value to a list of addresses. */
-function splitAddresses(value: string): string[] {
-  return value
-    .split(',')
-    .map((address) => address.trim())
-    .filter(Boolean)
 }

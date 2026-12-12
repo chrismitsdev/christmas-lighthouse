@@ -9,13 +9,15 @@
     "start": "next start",
     "typecheck": "next typegen && tsc",
     "lint": "biome check",
-    "check": "pnpm typecheck && pnpm lint",
+    "test": "vitest run",
+    "check": "pnpm typecheck && pnpm lint && pnpm test",
     "email": "email dev",
     "clean": "rimraf node_modules .next pnpm-lock.yaml"
   },
   "devDependencies": {
     "@adamscybot/react-leaflet-component-marker": "^2.0.3",
     "@biomejs/biome": "^2.6.10",
+    "@chrismitsdev/contact-mail": "github:chrismitsdev/contact-mail#v1.0.0",
     "@chrismitsdev/menu-data": "github:chrismitsdev/menu-data#v1.0.3",
     "@react-email/ui": "^6.11.19",
     "@tailwindcss/postcss": "^4.3.5",
@@ -23,6 +25,7 @@
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
+    "@upstash/redis": "^1.41.1",
     "@vercel/analytics": "^2.0.1",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
@@ -47,7 +50,8 @@
     "tailwind-merge": "^3.7.3",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
-    "valibot": "^1.6.0"
+    "valibot": "^1.6.0",
+    "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@12.28.0"
 }
