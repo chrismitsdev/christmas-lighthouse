@@ -256,6 +256,10 @@
                 "rate-limited": {
                   "title": "Too many messages",
                   "description": "You've sent several messages in a short time. Please try again in a few minutes."
+                },
+                "too-fast": {
+                  "title": "Please try again",
+                  "description": "The form was sent too quickly. Please wait a few seconds and send it again."
                 }
               }
             }
