@@ -23,8 +23,12 @@ pnpm install
 pnpm dev        # start the dev server
 pnpm typecheck  # TypeScript
 pnpm lint       # Biome
+pnpm test       # Vitest
+pnpm check      # typecheck, lint and test
 pnpm email      # preview the contact form email
 ```
+
+A pre-push hook runs `pnpm check` and aborts the push if it fails. CI runs the same check on pull requests and `main`.
 
 The contact form needs these environment variables (in `.env.local` for development, in Vercel for production):
 
@@ -35,7 +39,7 @@ The contact form needs these environment variables (in `.env.local` for developm
 | `CONTACT_EMAIL_TO`   | `owner@example.com`                           | Recipient(s), comma-separated          |
 | `CONTACT_EMAIL_CC`   | `dev@example.com`                             | Optional, comma-separated              |
 
-Replies go straight to the visitor (the email's reply-to is their address). Sending, bot checks, the content filter and rate limiting (3 per IP per 10 minutes, 10 per day) come from [`@chrismitsdev/contact-mail`](https://github.com/chrismitsdev/contact-mail). Rate limiting uses `CONTACT_REDIS_KV_REST_API_URL` and `_TOKEN` (the shared Upstash database, Production and Preview only); without them, locally, it's off. A pre-push hook runs typegen, typecheck and lint.
+Replies go straight to the visitor (the email's reply-to is their address). Sending, bot checks, the content filter and rate limiting (3 per IP per 10 minutes, 10 per day) come from [`@chrismitsdev/contact-mail`](https://github.com/chrismitsdev/contact-mail). Rate limiting uses `CONTACT_REDIS_KV_REST_API_URL` and `_TOKEN` (the shared Upstash database, Production and Preview only); without them, locally, it's off.
 
 ## Updating for a new season
 
