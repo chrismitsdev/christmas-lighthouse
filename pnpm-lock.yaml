@@ -192,8 +192,8 @@ importers:
         specifier: ^2.6.10
         version: 2.6.10
       '@chrismitsdev/contact-mail':
-        specifier: github:chrismitsdev/contact-mail#v1.2.0
-        version: https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/aa82bdb524d3a6b537a3f319e95ecc368df58ad6(@upstash/redis@1.41.1)(react@19.3.1)(resend@6.43.2(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))
+        specifier: github:chrismitsdev/contact-mail#v1.2.1
+        version: https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/abbb6912185b505a7b6c9f658eaed3e689c94f6d(@upstash/redis@1.41.1)(react@19.3.1)(resend@6.43.2(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))
       '@chrismitsdev/menu-data':
         specifier: github:chrismitsdev/menu-data#v1.0.3
         version: https://codeload.github.com/chrismitsdev/menu-data/tar.gz/792cb12f955a3d1755cd2b2e93f43634b4bb93bc
@@ -423,9 +423,9 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@chrismitsdev/contact-mail@https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/aa82bdb524d3a6b537a3f319e95ecc368df58ad6':
-    resolution: {gitHosted: true, integrity: sha512-c2mgpAugurkrdUdBECTEB21sQfgzfdE4vwiDDfY2ZuQU/y6pWnG4/aV0Y7lO8IYzzpKPBBVBhPvlegWp5kWRbA==, tarball: https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/aa82bdb524d3a6b537a3f319e95ecc368df58ad6}
-    version: 1.2.0
+  '@chrismitsdev/contact-mail@https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/abbb6912185b505a7b6c9f658eaed3e689c94f6d':
+    resolution: {gitHosted: true, integrity: sha512-jX5qRuA/T9VhlAm/NkXOoUMP3131mpB9jIcEVf3Kf4bl0TyKRkMcU/L/XrdaUdJVHnMExZwJf92h8Rq2aGIw4Q==, tarball: https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/abbb6912185b505a7b6c9f658eaed3e689c94f6d}
+    version: 1.2.1
     peerDependencies:
       '@upstash/redis': ^1.41.1
       react: ^19.0.0
@@ -3364,7 +3364,7 @@ snapshots:
   '@biomejs/cli-win32-x64@2.6.10':
     optional: true
 
-  '@chrismitsdev/contact-mail@https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/aa82bdb524d3a6b537a3f319e95ecc368df58ad6(@upstash/redis@1.41.1)(react@19.3.1)(resend@6.43.2(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))':
+  '@chrismitsdev/contact-mail@https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/abbb6912185b505a7b6c9f658eaed3e689c94f6d(@upstash/redis@1.41.1)(react@19.3.1)(resend@6.43.2(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))':
     dependencies:
       resend: 6.43.2(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
     optionalDependencies:
