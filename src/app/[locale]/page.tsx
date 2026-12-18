@@ -10,6 +10,7 @@ import {Highlights} from '@/src/components/page/index/highlights'
 import {IndexNavigation} from '@/src/components/page/index/index-navigation'
 import {Location} from '@/src/components/page/index/location'
 import {Parade} from '@/src/components/page/index/parade'
+import {Sponsors} from '@/src/components/page/index/sponsors'
 import {ScrollTopButton} from '@/src/components/shared/scroll-top-button'
 import {getUpcomingEvents, isParadeUpcoming} from '@/src/lib/events'
 import {localeAlternates} from '@/src/lib/seo'
@@ -48,6 +49,7 @@ export default function IndexPage() {
           events={upcomingEvents}
         />
         <Games id='games' />
+        <Sponsors id='sponsors' />
         <Contact id='contact' />
         <Location id='location' />
       </main>
