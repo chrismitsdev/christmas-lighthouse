@@ -225,6 +225,14 @@
             "ufo": "UFO"
           }
         },
+        "sponsors": {
+          "nav-link": "Χορηγοί",
+          "section-header": {
+            "title": "Οι χορηγοί μας",
+            "description": "Ευχαριστούμε θερμά τους χορηγούς που στηρίζουν το The Christmas Lighthouse."
+          },
+          "organizers-alt": "Διοργάνωση: Δήμος Αλεξανδρούπολης και The Christmas Lighthouse"
+        },
         "contact": {
           "nav-link": "Επικοινωνία",
           "section-header": {

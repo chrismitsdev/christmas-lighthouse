@@ -16,6 +16,7 @@ const links: (keyof Messages['pages']['index']['sections'])[] = [
   'parade',
   'activities',
   'games',
+  'sponsors',
   'contact',
   'location'
 ]

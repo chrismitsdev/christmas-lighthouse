@@ -225,6 +225,14 @@
             "ufo": "UFO"
           }
         },
+        "sponsors": {
+          "nav-link": "Sponsors",
+          "section-header": {
+            "title": "Our sponsors",
+            "description": "A warm thank you to the sponsors who support The Christmas Lighthouse."
+          },
+          "organizers-alt": "Organised by the Municipality of Alexandroupoli and The Christmas Lighthouse"
+        },
         "contact": {
           "nav-link": "Contact",
           "section-header": {
