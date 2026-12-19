@@ -37,7 +37,7 @@
     "next": "^16.5.2",
     "next-intl": "^4.17.3",
     "postcss": "^8.5.35",
-    "radix-ui": "^1.8.4",
+    "radix-ui": "^1.9.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-email": "^6.11.20",
