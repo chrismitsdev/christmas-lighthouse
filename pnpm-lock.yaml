@@ -193,7 +193,7 @@ importers:
         version: 2.6.11
       '@chrismitsdev/contact-mail':
         specifier: github:chrismitsdev/contact-mail#v1.2.1
-        version: https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/abbb6912185b505a7b6c9f658eaed3e689c94f6d(resend@6.45.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))
+        version: https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/abbb6912185b505a7b6c9f658eaed3e689c94f6d(resend@6.47.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))
       '@chrismitsdev/menu-data':
         specifier: github:chrismitsdev/menu-data#v1.0.3
         version: https://codeload.github.com/chrismitsdev/menu-data/tar.gz/792cb12f955a3d1755cd2b2e93f43634b4bb93bc
@@ -270,8 +270,8 @@ importers:
         specifier: ^2.4.0
         version: 2.4.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       resend:
-        specifier: ^6.45.0
-        version: 6.45.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
+        specifier: ^6.46.0
+        version: 6.47.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       rimraf:
         specifier: 6.1.5
         version: 6.1.5
@@ -2939,8 +2939,8 @@ packages:
     resolution: {integrity: sha512-Xf0nWe6RseziFMu+Ap9biiUbmplq6S9/p+7w7YXP/JBHhrUDDUhwa+vANyubuqfZWTveU//DYVGsDG7RKL/vEw==}
     engines: {node: '>=0.10.0'}
 
-  resend@6.45.0:
-    resolution: {integrity: sha512-OI7clrKrD868/X3AySH/VTN03H01u+5WzXpKsZ0doTsSMxGfvturMqUMS/JQvaUleIten5yupwLdnw2U7HMbGw==}
+  resend@6.47.0:
+    resolution: {integrity: sha512-/q7htWn8LinnhiMea2J08OUGBGEl/POCiwJ6V6qVu4Wqu1QQcEImcgWTiBCArHb/B1ek217fK1PsEht2PIAMGA==}
     engines: {node: '>=20'}
     peerDependencies:
       '@react-email/render': '*'
@@ -3349,9 +3349,9 @@ snapshots:
   '@biomejs/cli-win32-x64@2.6.11':
     optional: true
 
-  '@chrismitsdev/contact-mail@https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/abbb6912185b505a7b6c9f658eaed3e689c94f6d(resend@6.45.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))':
+  '@chrismitsdev/contact-mail@https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/abbb6912185b505a7b6c9f658eaed3e689c94f6d(resend@6.47.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))':
     dependencies:
-      resend: 6.45.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
+      resend: 6.47.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
     optionalDependencies:
       '@upstash/redis': 1.41.1
       react: 19.3.1
@@ -5529,7 +5529,7 @@ snapshots:
 
   require-from-string@2.0.2: {}
 
-  resend@6.45.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)):
+  resend@6.47.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)):
     dependencies:
       postal-mime: 2.7.6
       standardwebhooks: 1.1.1
