@@ -17,7 +17,7 @@
   "devDependencies": {
     "@adamscybot/react-leaflet-component-marker": "^2.0.3",
     "@biomejs/biome": "^2.6.11",
-    "@chrismitsdev/contact-mail": "github:chrismitsdev/contact-mail#v1.2.1",
+    "@chrismitsdev/contact-mail": "github:chrismitsdev/contact-mail#v1.2.2",
     "@chrismitsdev/menu-data": "github:chrismitsdev/menu-data#v1.0.3",
     "@react-email/ui": "^6.11.21",
     "@tailwindcss/postcss": "^4.3.5",

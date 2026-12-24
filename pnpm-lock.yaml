@@ -192,8 +192,8 @@ importers:
         specifier: ^2.6.11
         version: 2.6.11
       '@chrismitsdev/contact-mail':
-        specifier: github:chrismitsdev/contact-mail#v1.2.1
-        version: https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/abbb6912185b505a7b6c9f658eaed3e689c94f6d(resend@6.48.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))
+        specifier: github:chrismitsdev/contact-mail#v1.2.2
+        version: https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/0f59dcb2941c8a8fececb2303295c5da848078d2(@upstash/redis@1.41.1)(react@19.3.1)(resend@6.48.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))
       '@chrismitsdev/menu-data':
         specifier: github:chrismitsdev/menu-data#v1.0.3
         version: https://codeload.github.com/chrismitsdev/menu-data/tar.gz/792cb12f955a3d1755cd2b2e93f43634b4bb93bc
@@ -423,11 +423,18 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@chrismitsdev/contact-mail@https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/abbb6912185b505a7b6c9f658eaed3e689c94f6d':
-    resolution: {gitHosted: true, integrity: sha512-jX5qRuA/T9VhlAm/NkXOoUMP3131mpB9jIcEVf3Kf4bl0TyKRkMcU/L/XrdaUdJVHnMExZwJf92h8Rq2aGIw4Q==, tarball: https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/abbb6912185b505a7b6c9f658eaed3e689c94f6d}
-    version: 1.2.1
+  '@chrismitsdev/contact-mail@https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/0f59dcb2941c8a8fececb2303295c5da848078d2':
+    resolution: {gitHosted: true, integrity: sha512-/eGT47NUlIWJIX59nzFALuZ63KkqE4wL4p/f85NWqb/aLdeIyvt/5wnPGMEBmB90utfPCGU3rQPyzogiUtqjjA==, tarball: https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/0f59dcb2941c8a8fececb2303295c5da848078d2}
+    version: 1.2.2
     peerDependencies:
+      '@upstash/redis': ^1.41.1
+      react: ^19.0.0
       resend: ^6.43.0
+    peerDependenciesMeta:
+      '@upstash/redis':
+        optional: true
+      react:
+        optional: true
 
   '@chrismitsdev/menu-data@https://codeload.github.com/chrismitsdev/menu-data/tar.gz/792cb12f955a3d1755cd2b2e93f43634b4bb93bc':
     resolution: {gitHosted: true, integrity: sha512-FjYn6UrjsNvNtK2Eb1xediHhyjskS+gJJGy8yaBYsfloA/HY8i/t8J00G6zgmDzMOgznG7nie53e46vw+8B1EA==, tarball: https://codeload.github.com/chrismitsdev/menu-data/tar.gz/792cb12f955a3d1755cd2b2e93f43634b4bb93bc}
@@ -3349,7 +3356,7 @@ snapshots:
   '@biomejs/cli-win32-x64@2.6.11':
     optional: true
 
-  '@chrismitsdev/contact-mail@https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/abbb6912185b505a7b6c9f658eaed3e689c94f6d(resend@6.48.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))':
+  '@chrismitsdev/contact-mail@https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/0f59dcb2941c8a8fececb2303295c5da848078d2(@upstash/redis@1.41.1)(react@19.3.1)(resend@6.48.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))':
     dependencies:
       resend: 6.48.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
     optionalDependencies:
