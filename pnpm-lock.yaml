@@ -198,8 +198,8 @@ importers:
         specifier: github:chrismitsdev/menu-data#v1.0.3
         version: https://codeload.github.com/chrismitsdev/menu-data/tar.gz/792cb12f955a3d1755cd2b2e93f43634b4bb93bc
       '@react-email/ui':
-        specifier: ^6.11.21
-        version: 6.11.21(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^6.11.22
+        version: 6.11.22(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tailwindcss/postcss':
         specifier: ^4.3.5
         version: 4.3.5
@@ -261,8 +261,8 @@ importers:
         specifier: ^19.3.1
         version: 19.3.1(react@19.3.1)
       react-email:
-        specifier: ^6.11.21
-        version: 6.11.21(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^6.11.22
+        version: 6.11.22(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-leaflet:
         specifier: ^5.0.0
         version: 5.0.0(leaflet@1.9.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -1782,8 +1782,8 @@ packages:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
       react-dom: ^18.0 || ^19.0 || ^19.0.0-rc
 
-  '@react-email/ui@6.11.21':
-    resolution: {integrity: sha512-SnUsJZqIdF2uz4t5R/I7psmvdVEP60FHOk5jo+fo6ooUMvJ0rGGFZF+P4K0GQE5EVHSCeebQPPqWroRAV3m6yA==}
+  '@react-email/ui@6.11.22':
+    resolution: {integrity: sha512-B7d2fKZQW1McHi0djPiUGxgU61XhV3KBzdoM8aC5T8R3sxilfR0MEHjxVpV8oykAvB8Yu7cUFXqtsoJw2y3D9w==}
 
   '@react-leaflet/core@3.0.0':
     resolution: {integrity: sha512-3EWmekh4Nz+pGcr+xjf0KNyYfC3U2JjnkWsh0zcqaexYqmmB5ZhH37kz41JXGmKzpaMZCnPofBBm64i+YrEvGQ==}
@@ -2870,8 +2870,8 @@ packages:
     peerDependencies:
       react: ^19.3.1
 
-  react-email@6.11.21:
-    resolution: {integrity: sha512-QtBVpSK8HG/vj5oOYpufHGHvO5MEFaarYKxzPWVnaATm/5EzhooeWknWkeW7neyDCdPINilfnNY2VEje+CJO7A==}
+  react-email@6.11.22:
+    resolution: {integrity: sha512-uBHOrCt1uNa01wQboneuha68vKjmomuiA+9HdusI/5ofbRB+VsoZkUKWk0I50KnsMOyEzJNi/tWJaGOIBLWo8w==}
     engines: {node: '>=20.19.0'}
     hasBin: true
     peerDependencies:
@@ -4550,7 +4550,7 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@react-email/ui@6.11.21(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@react-email/ui@6.11.22(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       esbuild: 0.28.2
       jiti: 2.6.1
@@ -5454,7 +5454,7 @@ snapshots:
       react: 19.3.1
       scheduler: 0.28.0
 
-  react-email@6.11.21(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-email@6.11.22(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@babel/parser': 7.29.2
       '@babel/traverse': 7.29.0
