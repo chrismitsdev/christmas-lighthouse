@@ -193,7 +193,7 @@ importers:
         version: 2.6.11
       '@chrismitsdev/contact-mail':
         specifier: github:chrismitsdev/contact-mail#v1.2.2
-        version: https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/0f59dcb2941c8a8fececb2303295c5da848078d2(@upstash/redis@1.41.1)(react@19.3.1)(resend@6.48.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))
+        version: https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/0f59dcb2941c8a8fececb2303295c5da848078d2(resend@6.48.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))
       '@chrismitsdev/menu-data':
         specifier: github:chrismitsdev/menu-data#v1.0.3
         version: https://codeload.github.com/chrismitsdev/menu-data/tar.gz/792cb12f955a3d1755cd2b2e93f43634b4bb93bc
@@ -240,8 +240,8 @@ importers:
         specifier: ^1.9.4
         version: 1.9.4
       lucide-react:
-        specifier: ^1.94.0
-        version: 1.94.0(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^1.95.0
+        version: 1.95.0(@types/react@19.3.4)(react@19.3.1)
       next:
         specifier: ^16.5.3
         version: 16.5.3(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -427,14 +427,7 @@ packages:
     resolution: {gitHosted: true, integrity: sha512-/eGT47NUlIWJIX59nzFALuZ63KkqE4wL4p/f85NWqb/aLdeIyvt/5wnPGMEBmB90utfPCGU3rQPyzogiUtqjjA==, tarball: https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/0f59dcb2941c8a8fececb2303295c5da848078d2}
     version: 1.2.2
     peerDependencies:
-      '@upstash/redis': ^1.41.1
-      react: ^19.0.0
       resend: ^6.43.0
-    peerDependenciesMeta:
-      '@upstash/redis':
-        optional: true
-      react:
-        optional: true
 
   '@chrismitsdev/menu-data@https://codeload.github.com/chrismitsdev/menu-data/tar.gz/792cb12f955a3d1755cd2b2e93f43634b4bb93bc':
     resolution: {gitHosted: true, integrity: sha512-FjYn6UrjsNvNtK2Eb1xediHhyjskS+gJJGy8yaBYsfloA/HY8i/t8J00G6zgmDzMOgznG7nie53e46vw+8B1EA==, tarball: https://codeload.github.com/chrismitsdev/menu-data/tar.gz/792cb12f955a3d1755cd2b2e93f43634b4bb93bc}
@@ -2665,8 +2658,8 @@ packages:
     resolution: {integrity: sha512-ja1E3yCr9i/0hmBVaM0bfwDjnGy8I/s6PP4DFp+yP+a+mrHO4Rm7DtmnqROTUkHIkqffC84YY7AeqX6oFk0WFg==}
     engines: {node: '>=18'}
 
-  lucide-react@1.94.0:
-    resolution: {integrity: sha512-24k8ZpNKUwjFWDVjNwywaE6Do7tWZNidqAk2oRWxvRd8u6xVOnmrcqUHpnwAJey76Kv3HHGZb0F/doLvuunJSQ==}
+  lucide-react@1.95.0:
+    resolution: {integrity: sha512-fPg1dm4dSJH0dxfjPSm08KfAXWxOm4p/uUJABiN4usg3fYueVD7pMkp7ndtHigv84aKGSTQFnpdN41f8cP0Bfg==}
     peerDependencies:
       '@types/react': '*'
       react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
@@ -3356,7 +3349,7 @@ snapshots:
   '@biomejs/cli-win32-x64@2.6.11':
     optional: true
 
-  '@chrismitsdev/contact-mail@https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/0f59dcb2941c8a8fececb2303295c5da848078d2(@upstash/redis@1.41.1)(react@19.3.1)(resend@6.48.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))':
+  '@chrismitsdev/contact-mail@https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/0f59dcb2941c8a8fececb2303295c5da848078d2(resend@6.48.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))':
     dependencies:
       resend: 6.48.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
     optionalDependencies:
@@ -5209,7 +5202,7 @@ snapshots:
       is-unicode-supported: 2.1.0
       yoctocolors: 2.2.0
 
-  lucide-react@1.94.0(@types/react@19.3.4)(react@19.3.1):
+  lucide-react@1.95.0(@types/react@19.3.4)(react@19.3.1):
     dependencies:
       react: 19.3.1
     optionalDependencies:
