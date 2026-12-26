@@ -43,7 +43,7 @@
     "react-email": "^6.11.22",
     "react-leaflet": "^5.0.0",
     "react-snowfall": "^2.4.0",
-    "resend": "^6.51.1",
+    "resend": "^6.51.2",
     "rimraf": "6.1.6",
     "sharp": "^0.35.6",
     "sonner": "^2.0.8",
