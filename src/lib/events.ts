@@ -78,6 +78,18 @@ export function isParadeUpcoming(now = new Date()): boolean {
   return todayInGreece(now) <= PARADE_DATE
 }
 
+/** Last day the park is open, in Greek time (see about.season in messages). */
+export const SEASON_END = '2027-01-10'
+
+/**
+ * Whether the season has ended (from the day after SEASON_END, Greek time).
+ * The index page then shows its off-season version until the next season's
+ * dates are set.
+ */
+export function isSeasonOver(now = new Date()): boolean {
+  return todayInGreece(now) > SEASON_END
+}
+
 export type UpcomingEvent = Event & {isToday: boolean}
 
 /**
