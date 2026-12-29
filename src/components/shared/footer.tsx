@@ -7,6 +7,7 @@ import {Container} from '@/src/components/shared/container'
 import {IconButton} from '@/src/components/ui/icon-button'
 import {Separator} from '@/src/components/ui/separator'
 import {Typography} from '@/src/components/ui/typography'
+import {socialLinks} from '@/src/lib/social'
 
 function Footer() {
   return (
@@ -24,7 +25,7 @@ function Footer() {
               asChild
             >
               <a
-                href='https://www.facebook.com/TheChristmasLighthouseAXD'
+                href={socialLinks.facebook}
                 rel='noopener'
                 target='_blank'
               >
@@ -36,7 +37,7 @@ function Footer() {
               asChild
             >
               <a
-                href='https://www.instagram.com/the.christmas.lighthouse.axd'
+                href={socialLinks.instagram}
                 rel='noopener'
                 target='_blank'
               >

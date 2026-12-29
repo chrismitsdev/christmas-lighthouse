@@ -5,8 +5,6 @@ import {Manrope} from 'next/font/google'
 import {NextIntlClientProvider} from 'next-intl'
 import {getLocale, getTranslations} from 'next-intl/server'
 import {Toaster} from 'sonner'
-import {Footer} from '@/src/components/shared/footer'
-import {Header} from '@/src/components/shared/header'
 import {Snowfall} from '@/src/components/shared/snow-fall'
 import {routing} from '@/src/i18n/routing'
 import {siteUrl} from '@/src/lib/seo'
@@ -47,9 +45,7 @@ export default async function RootLayout({children}: LayoutProps<'/[locale]'>) {
     >
       <body className='bg-app-background text-app-foreground'>
         <NextIntlClientProvider>
-          <Header />
           {children}
-          <Footer />
           <Toaster
             position='top-center'
             offset={52}
