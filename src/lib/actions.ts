@@ -1,6 +1,12 @@
 'use server'
 
-import {botSignal, clientIp, isSpamLike} from '@chrismitsdev/contact-mail'
+import {
+  botSignal,
+  clientIp,
+  isSpamLike,
+  isValidPhone,
+  normalizePhone
+} from '@chrismitsdev/contact-mail'
 import {headers} from 'next/headers'
 import type {Locale} from 'next-intl'
 import {
@@ -13,7 +19,6 @@ import {
   nonEmpty,
   object,
   pipe,
-  regex,
   safeParse,
   string,
   transform,
@@ -29,7 +34,7 @@ const errorMessages = {
     fullnameMinLength: 'Τουλάχιστον 2 χαρακτήρες',
     fullnameMaxLength: 'Το πολύ 50 χαρακτήρες',
     email: 'Μη έγκυρη μορφή email',
-    phoneRegex: 'Μη έγκυρος αριθμός τηλεφώνου',
+    phone: 'Μη έγκυρος αριθμός. Για εξωτερικό, βάλτε κωδικό χώρας (π.χ. +359)',
     messageMaxLength: 'Το πολύ 1000 χαρακτήρες',
     messageSpam: 'Βρέθηκε ανεπιθύμητο μήνυμα. Δοκιμάστε να αναδιατυπώσετε.'
   },
@@ -39,7 +44,7 @@ const errorMessages = {
     fullnameMinLength: 'At least 2 characters',
     fullnameMaxLength: 'At most 50 characters',
     email: 'Invalid email format',
-    phoneRegex: 'Invalid phone number',
+    phone: 'Invalid number. Outside Greece, add the country code (e.g. +44)',
     messageMaxLength: 'At most 1000 characters',
     messageSpam: 'Spam-like message detected. Try rephrasing.'
   }
@@ -63,13 +68,9 @@ const ContactFormSchema = object({
   ),
   phone: pipe(
     ...trimmedNonEmptyString,
-    // Drop spaces, dashes, dots and brackets; a leading 00 means +.
-    transform((input) => input.replace(/[\s\-.()]/g, '').replace(/^00/, '+')),
-    // Greek numbers (10 digits, optionally +30) or any international number.
-    regex(
-      /^(\+30)?\d{10}$|^\+\d{8,15}$/,
-      ({lang}) => errorMessages[lang as Locale].phoneRegex
-    )
+    transform(normalizePhone),
+    // Greek numbers, or any number with its country code.
+    check(isValidPhone, ({lang}) => errorMessages[lang as Locale].phone)
   ),
   message: pipe(
     ...trimmedNonEmptyString,
