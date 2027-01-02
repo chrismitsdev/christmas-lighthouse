@@ -44,7 +44,7 @@
     "react-leaflet": "^5.0.0",
     "react-snowfall": "^2.4.0",
     "resend": "^6.51.2",
-    "rimraf": "6.1.6",
+    "rimraf": "6.1.7",
     "sharp": "^0.35.6",
     "sonner": "^2.0.8",
     "tailwind-merge": "^3.7.3",
