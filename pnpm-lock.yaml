@@ -193,7 +193,7 @@ importers:
         version: 2.6.12
       '@chrismitsdev/contact-mail':
         specifier: github:chrismitsdev/contact-mail#v1.3.0
-        version: https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/0c25a4d672a338bd6e2490fece8100e790d9a6b9(@upstash/redis@1.41.1)(react@19.3.1)(resend@6.51.2(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))
+        version: https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/0c25a4d672a338bd6e2490fece8100e790d9a6b9(resend@6.51.2(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))
       '@chrismitsdev/menu-data':
         specifier: github:chrismitsdev/menu-data#v1.0.3
         version: https://codeload.github.com/chrismitsdev/menu-data/tar.gz/792cb12f955a3d1755cd2b2e93f43634b4bb93bc
@@ -273,8 +273,8 @@ importers:
         specifier: ^6.51.2
         version: 6.51.2(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       rimraf:
-        specifier: 6.1.6
-        version: 6.1.6
+        specifier: 6.1.7
+        version: 6.1.7
       sharp:
         specifier: ^0.35.6
         version: 0.35.6(@types/node@26.6.12)
@@ -427,14 +427,7 @@ packages:
     resolution: {gitHosted: true, integrity: sha512-B+t8w/IHlsc/1+K19x0I8Ne4dQaaIw2QbF0h7FJCqbkT6kys3og8pZgfTRYEmA1M0AFTeOMtUOecYyPjOe2YRg==, tarball: https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/0c25a4d672a338bd6e2490fece8100e790d9a6b9}
     version: 1.3.0
     peerDependencies:
-      '@upstash/redis': ^1.41.1
-      react: ^19.0.0
       resend: ^6.43.0
-    peerDependenciesMeta:
-      '@upstash/redis':
-        optional: true
-      react:
-        optional: true
 
   '@chrismitsdev/menu-data@https://codeload.github.com/chrismitsdev/menu-data/tar.gz/792cb12f955a3d1755cd2b2e93f43634b4bb93bc':
     resolution: {gitHosted: true, integrity: sha512-FjYn6UrjsNvNtK2Eb1xediHhyjskS+gJJGy8yaBYsfloA/HY8i/t8J00G6zgmDzMOgznG7nie53e46vw+8B1EA==, tarball: https://codeload.github.com/chrismitsdev/menu-data/tar.gz/792cb12f955a3d1755cd2b2e93f43634b4bb93bc}
@@ -812,8 +805,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@isaacs/nonrecursive-glob-match@1.1.13':
-    resolution: {integrity: sha512-ap2HdFYRGVOtvlEWco4U6rroKG8eFIjVCZPggbCBzctGQ/b/U6AFpfYiQazEkpo7aHxf6e7rJjjuRttbcgCylQ==}
+  '@isaacs/nonrecursive-glob-match@1.1.14':
+    resolution: {integrity: sha512-eqjzNmPw1AyLqUOgS+CPLPCYk05vmZ1yXZeUg+Mv0Fg2YTCtPWVT87/Mf9Ybmhdvp4MSpUQofsme45w6pj+p9Q==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -2519,8 +2512,8 @@ packages:
     resolution: {integrity: sha512-FJhYRoDaiatfEkUK8HKlicmu/3SGFD51q3itKDGoSTysQJBnfOcxU5GxnhE1E6soB76MbT0MBtnKJuXyAx+96Q==}
     engines: {node: '>=6'}
 
-  glob@15.0.17:
-    resolution: {integrity: sha512-ZClFXPgIQl/n2mIs2fLmWdbzqW73zXTxz3woo0+UkRHC+eN3HqP/y52rWgDtjjXdTJr/lG8gbExvZBAQKWvLHw==}
+  glob@15.0.20:
+    resolution: {integrity: sha512-zbhDoU5polLwHCs+HMtGxj9JmcOtIu/hZu1nJ2l5HPpG/63m5/RN+hxbbrkQ482YYTgcOLiU0XL8tTuHACVrzQ==}
     engines: {node: 20 || >=22}
 
   graceful-fs@4.2.12:
@@ -2711,8 +2704,8 @@ packages:
     resolution: {integrity: sha512-VP79XUPxV2CigYP3jWwAUFSku2aKqBH7uTAapFWCBqutsbmDo96KY5o8uh6U+/YSIn5OxJnXp73beVkpqMIGhA==}
     engines: {node: '>=18'}
 
-  minimatch@11.0.28:
-    resolution: {integrity: sha512-jtXG/cRrI1RoEbBqbbMYLA/+rXk52vFbsbo5wW4+YnBnUwhQHbVT0/mPgdfwTlKq2m2MGRrWKELY/UomAaL0VQ==}
+  minimatch@11.0.31:
+    resolution: {integrity: sha512-0VVQGntbs5RFfnaw6ANgBB/l2Vxwxah4TK+yhXnTkpSpnQiBksd+msHqiZj3qhn3iTwZpFWTXZPfnOQCMTtcfA==}
     engines: {node: 20 || >=22}
 
   minimist@1.2.8:
@@ -2814,8 +2807,8 @@ packages:
   parseley@0.13.1:
     resolution: {integrity: sha512-uNBJZzmb60l6p6VWLTmevizNAGnE0xoSf1n0B4q3ntegDNzcS68NRCcBDZTcyXHxt2XhBChsCuqj4M+nChvE/A==}
 
-  path-scurry@4.1.6:
-    resolution: {integrity: sha512-s/ShmLvkGuw2IJ86bTLN+/CdttmMGWtmRjpgeaWCgisossA+iAxvIGuwaQvmTjNap7GXDgoN6Dan+X9G7z8I1g==}
+  path-scurry@4.1.8:
+    resolution: {integrity: sha512-Mv6fY5Eyc8PaF4BzBYbAWaTzpcF8nEzFF9O6hRVuiPI7TdJg5HYVtqgkilP8HbGAHpfHzI5jtlaB8GDKFMAr3Q==}
     engines: {node: 20 || >=22}
 
   pathe@2.0.3:
@@ -2961,8 +2954,8 @@ packages:
       '@react-email/render':
         optional: true
 
-  rimraf@6.1.6:
-    resolution: {integrity: sha512-pM3zwgzD1R0teSBwc/fPtyCmfdrU/xz6eS/3zK0obbTmDV1Pg50ep2qnSiXO4On71AMBgsSSrnET5U12OtYdlw==}
+  rimraf@6.1.7:
+    resolution: {integrity: sha512-8teZyUZp1sTo/leSqn0t5ok9SxRS7Lxrdsu5J0fwu5jw4kOyzYV1LOAkO+CqmEuwvVxJPBwYsq2FCM3SiehO3w==}
     engines: {node: 20 || >=22}
     hasBin: true
 
@@ -3362,7 +3355,7 @@ snapshots:
   '@biomejs/cli-win32-x64@2.6.12':
     optional: true
 
-  '@chrismitsdev/contact-mail@https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/0c25a4d672a338bd6e2490fece8100e790d9a6b9(@upstash/redis@1.41.1)(react@19.3.1)(resend@6.51.2(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))':
+  '@chrismitsdev/contact-mail@https://codeload.github.com/chrismitsdev/contact-mail/tar.gz/0c25a4d672a338bd6e2490fece8100e790d9a6b9(resend@6.51.2(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))':
     dependencies:
       resend: 6.51.2(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
     optionalDependencies:
@@ -3622,7 +3615,7 @@ snapshots:
   '@img/sharp-win32-x64@0.35.6':
     optional: true
 
-  '@isaacs/nonrecursive-glob-match@1.1.13': {}
+  '@isaacs/nonrecursive-glob-match@1.1.14': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
@@ -5140,10 +5133,10 @@ snapshots:
 
   get-nonce@1.0.1: {}
 
-  glob@15.0.17:
+  glob@15.0.20:
     dependencies:
-      minimatch: 11.0.28
-      path-scurry: 4.1.6
+      minimatch: 11.0.31
+      path-scurry: 4.1.8
 
   graceful-fs@4.2.12: {}
 
@@ -5281,9 +5274,9 @@ snapshots:
 
   mimic-function@5.0.1: {}
 
-  minimatch@11.0.28:
+  minimatch@11.0.31:
     dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.13
+      '@isaacs/nonrecursive-glob-match': 1.1.14
       brace-expansion: 5.1.6
 
   minimist@1.2.8: {}
@@ -5392,7 +5385,7 @@ snapshots:
       leac: 0.7.0
       peberminta: 0.10.0
 
-  path-scurry@4.1.6: {}
+  path-scurry@4.1.8: {}
 
   pathe@2.0.3: {}
 
@@ -5586,9 +5579,9 @@ snapshots:
     optionalDependencies:
       '@react-email/render': 2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
 
-  rimraf@6.1.6:
+  rimraf@6.1.7:
     dependencies:
-      glob: 15.0.17
+      glob: 15.0.20
       package-json-from-dist: 1.0.1
 
   rolldown@1.6.0:
